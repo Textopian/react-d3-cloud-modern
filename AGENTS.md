@@ -5,7 +5,7 @@ This document provides context and guidelines for AI agents working on the `reac
 ## Project Overview
 
 **Package Name:** `react-d3-cloud-modern`
-**Current Version:** 1.2.0
+**Current Version:** 1.2.1
 **Type:** React component library
 **Purpose:** A modern, security-focused word cloud component for React applications
 
