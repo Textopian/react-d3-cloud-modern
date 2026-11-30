@@ -1,7 +1,7 @@
 {
   "name": "react-d3-cloud-modern",
-  "version": "1.2.0",
-  "description": "Beautiful, interactive word clouds for React 16.8–19. Typed, small, ESM + CommonJS, built on d3-cloud.",
+  "version": "1.2.1",
+  "description": "React word cloud component: turn weighted words into an interactive SVG cloud. The maintained successor to react-d3-cloud, for React 16.8–19. Typed, ESM + CommonJS.",
   "license": "MIT",
   "author": "cph",
   "homepage": "https://github.com/Textopian/react-d3-cloud-modern",
@@ -73,6 +73,13 @@
     "data-visualization",
     "visualization",
     "svg",
-    "typescript"
+    "typescript",
+    "react-wordcloud",
+    "react-word-cloud",
+    "react-d3-cloud",
+    "react-19",
+    "tagcloud",
+    "word-frequency",
+    "chart"
   ]
 }

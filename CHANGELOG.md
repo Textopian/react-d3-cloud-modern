@@ -2,7 +2,16 @@
 
 All notable changes to `react-d3-cloud-modern`. Versions follow [semantic versioning](https://semver.org/).
 
-## 1.2.0 (Latest)
+## 1.2.1 (Latest)
+
+- Docs: The README now opens with the problem the package solves (the
+  original `react-d3-cloud` stops at React 18, so npm refuses it in a React 19
+  app) and six short feature lines, before the image.
+- Metadata: A problem-first npm description and more search keywords
+  (`react-wordcloud`, `react-d3-cloud`, `react-19`, …).
+- No code changes. The published `lib/` is identical to 1.2.0.
+
+## 1.2.0
 
 - Types: The package entry now exports `WordCloudProps` and `Word`:
   `import WordCloud, { type Word, type WordCloudProps } from 'react-d3-cloud-modern'`.

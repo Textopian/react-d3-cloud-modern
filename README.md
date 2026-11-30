@@ -1,26 +1,36 @@
 # react-d3-cloud-modern
 
-**Beautiful, interactive word clouds for React, in one line of JSX.**
+**A React word cloud component: give it words with weights, get an interactive SVG cloud where bigger means more important.**
 
 [![npm version](https://img.shields.io/npm/v/react-d3-cloud-modern?color=4f46e5)](https://www.npmjs.com/package/react-d3-cloud-modern)
 [![types included](https://img.shields.io/npm/types/react-d3-cloud-modern?color=0ea5e9)](#typescript)
 [![React 16.8–19](https://img.shields.io/badge/react-16.8%20%E2%80%93%2019-14b8a6)](#compatibility)
 [![license MIT](https://img.shields.io/npm/l/react-d3-cloud-modern?color=64748b)](LICENSE)
 
+**The problem it solves:** the popular
+[react-d3-cloud](https://github.com/Yoctol/react-d3-cloud) has not been
+released since 2022 and stops at React 18, so npm refuses to install it in a
+React 19 app. This package is its maintained successor: the same component and
+the same props, working on React 16.8 through 19.
+
+- **One line of JSX.** `<WordCloud data={words} />`, where each word is
+  `{ text, value }`.
+- **Drop-in replacement.** Coming from `react-d3-cloud`? Change the import and
+  you are done.
+- **Interactive.** Click and hover handlers receive the word and its position.
+- **Yours to style.** Fonts, sizes, colors, rotation and spacing, plus seeded
+  layouts that come out the same every time. The cloud scales to its
+  container.
+- **Typed.** TypeScript definitions ship with the package, with ES module and
+  CommonJS builds.
+- **Small and audited.** Four runtime dependencies. Every release is published
+  from CI with
+  [npm provenance](https://docs.npmjs.com/generating-provenance-statements).
+
 ![A word cloud rendered by react-d3-cloud-modern](https://raw.githubusercontent.com/Textopian/react-d3-cloud-modern/main/docs/hero.png)
 
-Give it a list of words with weights, and it lays them out with
-[d3-cloud](https://github.com/jasondavies/d3-cloud), the classic Wordle-style
-algorithm, so that bigger means more important. It is a maintained, modernized
-fork of [react-d3-cloud](https://github.com/Yoctol/react-d3-cloud) and a
-drop-in replacement for it.
-
-- **Works with your React.** 16.8 through 19, with ES module and CommonJS builds.
-- **Typed.** TypeScript definitions are included; nothing extra to install.
-- **Small and audited.** Four runtime dependencies, audited at every release.
-  Every version is published from CI with
-  [npm provenance](https://docs.npmjs.com/generating-provenance-statements).
-- **Responsive.** The cloud scales to the width of its container.
+The layout is [d3-cloud](https://github.com/jasondavies/d3-cloud), the classic
+Wordle-style algorithm.
 
 ## Quick start
 
