@@ -569,7 +569,10 @@ These were observed in Claude Code cloud sessions on this repo:
 - **Git proxy:** pushing branches works. Pushing tags and deleting remote
   branches both fail with "remote end hung up". Release via the workflow's
   manual trigger. When the user asks for branches to be deleted, use the
-  `branch-cleanup` skill (a temporary, self-deleting workflow run).
+  `branch-cleanup` skill (a temporary, self-deleting workflow run). Since
+  2026-11-30 the repo has "Automatically delete head branches" on, so GitHub
+  deletes a PR's branch when it is merged. The skill is now only needed for
+  branches closed without merging, or ones that never had a PR.
 - **GitHub MCP:** it can merge PRs, trigger and inspect workflow runs, and
   read job logs. It cannot create tags, change repository settings, or delete
   branches directly.
